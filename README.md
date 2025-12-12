@@ -79,7 +79,7 @@ HR dashboard tracking attrition patterns by job role, age group, and department 
 
 ## Experience
 
-- **Data Analyst Intern — Haroba Interior Infrastructure:** Built Power BI dashboards for reporting and insights.  
+- **Data Analyst Intern — Haroba Interior Infrastructure PVT.:** Built Power BI dashboards for reporting and insights.  
 - **British Airways Virtual Internship — Forage:** Performed sentiment analysis and presented business insights.
 
 ---
@@ -102,8 +102,8 @@ HR dashboard tracking attrition patterns by job role, age group, and department 
 
 ## Hire Me
 
-If you need a dashboard, analysis report, or ML/NLP prototype, please include:
-
+If you need a Data Science project, Power BI dashboard, analytical report, or ML/NLP prototype, I deliver complete, well-structured solutions for your business.
+Please include:-
 - **Goal:** What decision you want to improve.  
 - **Data source:** Excel, SQL, CSV, API, etc.  
 - **Deadline:** When you need it done.
